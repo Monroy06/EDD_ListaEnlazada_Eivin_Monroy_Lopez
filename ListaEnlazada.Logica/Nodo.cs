@@ -3,20 +3,21 @@
 // Se crea la estructura inicial de la solución y el espacio de nombres
 // MiListaEnlazada. La clase Nodo guarda un dato entero y una referencia
 // al siguiente nodo de la lista.
+using System;
+
 namespace EDD_ListaEnlazada_Eivin_Monroy_Lopez
 {
-    namespace MiListaEnlazada
+    public class Nodo
     {
-        public class Nodo
-        {
-            public int Dato;
-            public Nodo Siguiente;
+        // Campos
+        public int Dato;
+        public Nodo Siguiente;
 
-            public Nodo(int dato)
-            {
-                Dato = dato;
-                Siguiente = null;
-            }
+        // Constructor
+        public Nodo(int dato)
+        {
+            Dato = dato;
+            Siguiente = null;
         }
     }
 }
