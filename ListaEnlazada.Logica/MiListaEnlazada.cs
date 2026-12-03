@@ -149,5 +149,73 @@ namespace EDD_ListaEnlazada_Eivin_Monroy_Lopez
 
             return cadena;
         }
+
+        // Comprueba si un número es par.
+        public bool EsPar(int numero)
+        {
+            return numero % 2 == 0;
+        }
+
+        // Comprueba si un número es primo.
+        public bool EsPrimo(int numero)
+        {
+            if (numero < 2)
+            {
+                return false;
+            }
+
+            for (int i = 2; i <= numero / i; i++)
+            {
+                if (numero % i == 0)
+                {
+                    return false;
+                }
+            }
+
+            return true;
+        }
+
+        // Obtiene una nueva lista con los números pares.
+        public MiListaEnlazada ObtenerPares()
+        {
+            MiListaEnlazada pares = new MiListaEnlazada();
+
+            Nodo actual = _inicio;
+
+            while (actual != null)
+            {
+                if (EsPar(actual.Dato))
+                {
+                    pares.Agregar(actual.Dato);
+                }
+
+                actual = actual.Siguiente;
+            }
+
+            return pares;
+        }
+
+        // Obtiene una nueva lista con los números primos.
+        public MiListaEnlazada ObtenerPrimos()
+        {
+            MiListaEnlazada primos = new MiListaEnlazada();
+
+            Nodo actual = _inicio;
+
+            while (actual != null)
+            {
+                if (EsPrimo(actual.Dato))
+                {
+                    primos.Agregar(actual.Dato);
+                }
+
+                actual = actual.Siguiente;
+            }
+
+            return primos;
+        }
+
+
     }
 }
+            
