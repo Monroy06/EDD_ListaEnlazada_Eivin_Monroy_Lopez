@@ -49,5 +49,11 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ListaEnlazada.Logica\ListaEnlazada.Logica.csproj">
+      <Project>{0e4f778f-6a8f-7cdf-3da7-ad41e410c200}</Project>
+      <Name>ListaEnlazada.Logica</Name>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

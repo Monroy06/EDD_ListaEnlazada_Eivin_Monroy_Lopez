@@ -1,4 +1,6 @@
 <Solution>
   <Project Path="ListaEnlazada.Logica/ListaEnlazada.Logica.csproj" />
-  <Project Path="ListaEnlazada.UI.Consola/ListaEnlazada.UI.Consola.csproj" />
+  <Project Path="ListaEnlazada.UI.Consola/ListaEnlazada.UI.Consola.csproj" Id="89602b23-f318-462d-8a50-fab5fb09f87b">
+    <BuildDependency Project="ListaEnlazada.Logica/ListaEnlazada.Logica.csproj" />
+  </Project>
 </Solution>
